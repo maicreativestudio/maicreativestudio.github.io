@@ -3,49 +3,109 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>woom の規約・ポリシー</title>
+<meta name="description" content="マイクリエイティブスタジオ（Mai Creative Studio）は、体外受精・卵子凍結の記録管理アプリ「woom」を開発する日本の個人開発スタジオです。">
+<title>マイクリエイティブスタジオ | Mai Creative Studio</title>
 <style>
   :root { color-scheme: light; }
-  * { box-sizing: border-box; }
+  * { box-sizing: border-box; margin: 0; }
   body {
-    margin: 0; padding: 24px 20px 64px;
     background: #FBF1EB; color: #472A1E;
     font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Meiryo", sans-serif;
     line-height: 1.85; font-size: 15px;
+    padding: 40px 20px 64px;
   }
-  main { max-width: 720px; margin: 0 auto; background: #FFF9F5;
-         border: 1px solid #F1DED3; border-radius: 16px; padding: 28px 24px 40px; }
-  h1 { font-size: 22px; margin: 0 0 20px; }
-  h2 { font-size: 17px; margin: 32px 0 10px; padding-top: 4px; }
-  h3 { font-size: 15px; margin: 22px 0 8px; }
-  p, li { font-size: 15px; }
-  ul, ol { padding-left: 1.4em; }
-  li { margin-bottom: 6px; }
-  a { color: #8A3D22; }
-  code { background: #F9E9E0; border-radius: 4px; padding: 1px 5px; font-size: 13px; }
-  hr { border: 0; border-top: 1px solid #F1DED3; margin: 32px 0; }
-  blockquote { margin: 12px 0; padding: 8px 14px; border-left: 3px solid #EE805E;
-               background: #F9E9E0; border-radius: 0 8px 8px 0; }
-  .table-wrap { overflow-x: auto; }
-  table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  th, td { border: 1px solid #F1DED3; padding: 8px 10px; text-align: left; vertical-align: top; }
-  th { background: #F9E9E0; }
-  .home { display: inline-block; margin-bottom: 20px; font-size: 14px; color: #95837B; }
-  footer { max-width: 720px; margin: 24px auto 0; font-size: 12px; color: #95837B; text-align: center; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+
+  header { text-align: center; margin-bottom: 40px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 18px;
+    background: #EE805E; color: #FFF9F5;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 30px; font-weight: 700; margin-bottom: 14px;
+  }
+  h1 { font-size: 24px; line-height: 1.4; }
+  .en { color: #95837B; font-size: 13px; margin-top: 4px; }
+  .lead { margin-top: 18px; font-size: 15px; }
+
+  .card {
+    background: #FFF9F5; border: 1px solid #F1DED3; border-radius: 16px;
+    padding: 26px 24px; margin-top: 24px;
+  }
+  .card h2 { font-size: 18px; margin-bottom: 4px; }
+  .card .sub { color: #95837B; font-size: 13px; margin-bottom: 14px; }
+  ul.features { list-style: none; padding: 0; margin: 0 0 14px; }
+  ul.features li { padding-left: 1.5em; position: relative; margin-bottom: 6px; }
+  ul.features li::before { content: "✓"; position: absolute; left: 2px; color: #EE805E; font-weight: 700; }
+  .privacy-note {
+    background: #F9E9E0; border-radius: 10px; padding: 10px 14px;
+    font-size: 14px; margin-bottom: 14px;
+  }
+  .status { font-size: 14px; color: #95837B; }
+
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .links a {
+    display: inline-block; padding: 8px 18px; border-radius: 22px;
+    border: 1px solid #E4B8A5; color: #8A3D22; text-decoration: none;
+    font-size: 14px; font-weight: 600; background: #FFF9F5;
+  }
+  .links a:hover { background: #F9E9E0; }
+  .button {
+    display: inline-block; padding: 12px 26px; border-radius: 26px;
+    background: #8A3D22; color: #FFF9F5; text-decoration: none;
+    font-size: 15px; font-weight: 700;
+  }
+  .button:hover { opacity: 0.9; }
+  .contact-note { font-size: 13px; color: #95837B; margin-top: 12px; }
+
+  footer { text-align: center; margin-top: 40px; font-size: 12px; color: #95837B; }
 </style>
 </head>
 <body>
-<main>
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true">w</div>
+    <h1>マイクリエイティブスタジオ</h1>
+    <p class="en">Mai Creative Studio — an independent app studio in Japan</p>
+    <p class="lead">
+      不妊治療にまつわる複雑な記録の負担を、すこしでも軽くする。<br>
+      そんなアプリを、日本からひとつずつ丁寧につくっています。
+    </p>
+  </header>
 
-<h1>woom の規約・ポリシー</h1>
-<p>体外受精（IVF）の記録とお薬の管理のためのアプリ「woom」の、利用規約とプライバシーポリシーです。</p>
-<ul>
-<li><a href="./terms-of-service.html">woom 利用規約</a></li>
-<li><a href="./privacy-policy.html">woom プライバシーポリシー</a></li>
-</ul>
-<hr>
-<p>お問い合わせ: <a href="mailto:woom.support@gmail.com">woom.support@gmail.com</a></p>
-</main>
-<footer>woom — マイクリエイティブスタジオ</footer>
+  <section class="card">
+    <h2>woom（ウーム）</h2>
+    <p class="sub">体外受精・卵子凍結の記録管理アプリ</p>
+    <ul class="features">
+      <li>お薬・注射のスケジュール管理とリマインダー</li>
+      <li>凍結胚（たまご）の記録と、保管期限の管理</li>
+      <li>通院予定・検査数値・日々の体調の記録</li>
+    </ul>
+    <p class="privacy-note">
+      記録はすべてお使いの端末の中だけに保存されます。
+      治療の記録が外部のサーバーへ送信されることはありません。
+    </p>
+    <p class="status">現在、Google Play での公開に向けて準備中です（Android 先行・iOS 版も予定）。</p>
+    <div class="links">
+      <a href="./terms-of-service.html">利用規約</a>
+      <a href="./privacy-policy.html">プライバシーポリシー</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>ご意見・お問い合わせ</h2>
+    <p class="sub">woom へのご要望・不具合のご報告など、お気軽にどうぞ</p>
+    <p style="margin-bottom:16px;">
+      お問い合わせは「ご意見箱」（Google フォーム）にて受け付けています。
+    </p>
+    <a class="button" href="https://forms.gle/yWaeLBe3syuMiZZr7">ご意見箱を開く</a>
+    <p class="contact-note">
+      利用規約・プライバシーポリシーに関する連絡先は、各文書内に記載しています。
+    </p>
+  </section>
+
+  <footer>
+    © 2026 マイクリエイティブスタジオ（Mai Creative Studio）
+  </footer>
+</div>
 </body>
 </html>
