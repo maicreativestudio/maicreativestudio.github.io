@@ -4,7 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="マイクリエイティブスタジオ（Mai Creative Studio）は、体外受精・卵子凍結の記録管理アプリ「woom」を開発する日本の個人開発スタジオです。">
+<meta name="theme-color" content="#EE805E">
 <title>マイクリエイティブスタジオ | Mai Creative Studio</title>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="./woom-icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mai-creative-studio.com/">
+<meta property="og:title" content="マイクリエイティブスタジオ | Mai Creative Studio">
+<meta property="og:description" content="体外受精・卵子凍結の記録管理アプリ「woom」を開発する、日本の個人開発スタジオです。">
+<meta property="og:image" content="https://mai-creative-studio.com/woom-icon-512.png">
+<meta name="twitter:card" content="summary">
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; margin: 0; }
@@ -17,11 +27,11 @@
   .wrap { max-width: 720px; margin: 0 auto; }
 
   header { text-align: center; margin-bottom: 40px; }
+  /* アイコン画像は角丸なしの正方形。角丸は端末側で付くので、ここでは CSS で付ける */
   .mark {
-    width: 56px; height: 56px; border-radius: 18px;
-    background: #EE805E; color: #FFF9F5;
-    display: inline-flex; align-items: center; justify-content: center;
-    font-size: 30px; font-weight: 700; margin-bottom: 14px;
+    display: block; width: 76px; height: 76px; border-radius: 22%;
+    margin: 0 auto 16px;
+    box-shadow: 0 6px 18px rgba(138, 61, 34, 0.18);
   }
   h1 { font-size: 24px; line-height: 1.4; }
   .en { color: #95837B; font-size: 13px; margin-top: 4px; }
@@ -33,6 +43,12 @@
   }
   .card h2 { font-size: 18px; margin-bottom: 4px; }
   .card .sub { color: #95837B; font-size: 13px; margin-bottom: 14px; }
+  .app-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+  .app-icon {
+    width: 54px; height: 54px; border-radius: 22%; flex: none;
+    box-shadow: 0 3px 10px rgba(138, 61, 34, 0.14);
+  }
+  .app-head .sub { margin-bottom: 0; }
   ul.features { list-style: none; padding: 0; margin: 0 0 14px; }
   ul.features li { padding-left: 1.5em; position: relative; margin-bottom: 6px; }
   ul.features li::before { content: "✓"; position: absolute; left: 2px; color: #EE805E; font-weight: 700; }
@@ -63,7 +79,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="mark" aria-hidden="true">w</div>
+    <img class="mark" src="./woom-icon-192.png" width="192" height="192" alt="woom のアプリアイコン">
     <h1>マイクリエイティブスタジオ</h1>
     <p class="en">Mai Creative Studio — an independent app studio in Japan</p>
     <p class="lead">
@@ -73,8 +89,13 @@
   </header>
 
   <section class="card">
-    <h2>woom（ウーム）</h2>
-    <p class="sub">体外受精・卵子凍結の記録管理アプリ</p>
+    <div class="app-head">
+      <img class="app-icon" src="./woom-icon-192.png" width="192" height="192" alt="" aria-hidden="true">
+      <div>
+        <h2>woom（ウーム）</h2>
+        <p class="sub">体外受精・卵子凍結の記録管理アプリ</p>
+      </div>
+    </div>
     <ul class="features">
       <li>お薬・注射のスケジュール管理とリマインダー</li>
       <li>凍結胚（たまご）の記録と、保管期限の管理</li>
